@@ -1,0 +1,5 @@
+2026-05-15T10:54:28.858Z - error: new row for relation "tickets" violates check constraint "tickets_priority_check"
+    at C:\Users\user\Desktop\MERN\server\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async exports.createTicket (C:\Users\user\Desktop\MERN\server\controllers\ticketController.js:339:20)
+
